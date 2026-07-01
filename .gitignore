@@ -1,0 +1,7 @@
+ttt
+*.o
+history.txt
+.DS_Store
+.vscode/
+.idea/
+*~
